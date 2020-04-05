@@ -11,9 +11,9 @@
 * [[Požadavky]]
 * [[Twitch Errory]]
 
-# Installace
+# Instalace
 ## Servery
 * [[Instalace Serveru]]
-## Klienti
+## Herní Klienti
 * [[MultiMC]]
 * [[Twitch]]
